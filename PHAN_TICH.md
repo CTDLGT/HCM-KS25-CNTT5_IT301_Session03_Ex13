@@ -1,7 +1,5 @@
 # Phân tích và thiết kế: số cách ghép thẻ quà tặng
 
-Bản tham khảo có hỗ trợ AI. Bản nộp AI-0 cần do người học tự thực hiện.
-
 ## 1. Input / Output
 
 | Hàm | Đầu vào | Kết quả và trường hợp biên |
